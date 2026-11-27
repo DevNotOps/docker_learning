@@ -1,5 +1,59 @@
 # Docker Commands Cheat Sheet
 
+A short reference of the Docker commands I use most, with one line explaining each.
+
+## 1. The project and the problem it solves
+
+Docker has many commands and flags. This cheat sheet keeps the common ones in one place, grouped by task, so they are quick to find.
+
+## 2. Technologies and versions
+
+- Docker Engine and Docker CLI
+- Docker Compose
+- The examples use the public `nginx` image.
+
+## 3. Requirements and dependencies
+
+- Docker installed (see https://docs.docker.com/get-docker/)
+
+## 4. Install and run
+
+There is nothing to install from this repo. Check your Docker setup:
+
+```bash
+docker --version
+docker info
+```
+
+## 5. Environment variables and secrets
+
+None. When you pass secrets to containers, use an env file or Docker secrets and keep them out of Git.
+
+## 6. How to use it
+
+Open the sections below and copy the commands:
+
+1. Check the Docker installation
+2. Manage images (`pull`, `images`, `rmi`)
+3. Run containers (`run`, `-d`, `-p`, `--name`)
+4. List containers (`ps`, `ps -a`)
+5. Stop, start and remove containers
+6. View logs and enter containers
+7. Build an image from a Dockerfile
+8. Docker Compose commands
+
+The full list and an example workflow are in the section further down this file.
+
+## 7. Screenshots / demo
+
+None needed. Every command has a short description under it.
+
+## 8. Tests
+
+Not applicable. Try each command on a test machine.
+
+---
+
 ## 1. Check Docker installation
 
 ```bash
